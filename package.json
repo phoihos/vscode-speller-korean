@@ -110,7 +110,7 @@
   },
   "dependencies": {
     "@phoihos/vsce-util": "github:phoihos/vsce-util#v0.1.0",
-    "axios": "^1.15.2",
+    "axios": "^1.16.0",
     "cheerio": "^1.2.0"
   }
 }
